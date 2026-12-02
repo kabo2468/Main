@@ -1,17 +1,17 @@
 {
-    "version": "1.38.6",
+    "version": "1.38.7",
     "description": "Provides secure access to Cloud SQL Second Generation instances without having to add Authorized networks or configure SSL.",
     "homepage": "https://cloud.google.com/sql/docs/mysql/sql-proxy",
     "license": "Apache-2.0",
     "depends": "gcloud",
     "architecture": {
         "64bit": {
-            "url": "https://storage.googleapis.com/cloudsql-proxy/v1.38.6/cloud_sql_proxy_x64.exe#/cloud_sql_proxy.exe",
-            "hash": "78ab3e53feec045654d3a13c74f558980730f8582b505d5af4f0f056371da5e5"
+            "url": "https://storage.googleapis.com/cloudsql-proxy/v1.38.7/cloud_sql_proxy_x64.exe#/cloud_sql_proxy.exe",
+            "hash": "dfbfae13ec0909ad612317fca6d2cce99dc2b5ee6a98067723400adfb4d08b14"
         },
         "32bit": {
-            "url": "https://storage.googleapis.com/cloudsql-proxy/v1.38.6/cloud_sql_proxy_x86.exe#/cloud_sql_proxy.exe",
-            "hash": "6b1882a2546f4081dd1305a7b2b0ba66a8c638fe63fb24635271a8b4a6f8edf3"
+            "url": "https://storage.googleapis.com/cloudsql-proxy/v1.38.7/cloud_sql_proxy_x86.exe#/cloud_sql_proxy.exe",
+            "hash": "ec85aa39f32fcbaf75681d72ed3b7ded22cd28d1e754ff51babb3a2faa23ea9b"
         }
     },
     "bin": "cloud_sql_proxy.exe",
