@@ -1,12 +1,12 @@
 {
-    "version": "2.134.0",
+    "version": "2.136.0",
     "description": "Command line interface for Artifactory and Bintray",
     "homepage": "https://jfrog.com/getcli/",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://releases.jfrog.io/artifactory/jfrog-cli/v2/2.134.0/jfrog-cli-windows-amd64/jfrog.exe",
-            "hash": "b8c55cfb4a20327da51717b226a286026ae8ed689e3ad480fceff2343f99254d"
+            "url": "https://releases.jfrog.io/artifactory/jfrog-cli/v2/2.136.0/jfrog-cli-windows-amd64/jfrog.exe",
+            "hash": "b0aa1f3522f1df3beb8888ece075b66e983c553f6255d41b68eb114813673c1c"
         }
     },
     "bin": "jfrog.exe",
