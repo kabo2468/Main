@@ -1,12 +1,12 @@
 {
-    "version": "18.0.4",
+    "version": "18.1.0",
     "description": "Free database schema discovery and comprehension tool",
     "homepage": "https://www.schemacrawler.com/",
     "license": "EPL-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.0.4/SchemaCrawler-18.0.4.msi",
-            "hash": "929ae03ca95caf92b046858e170d92a25a7ab2fdf33b2115a091289bab31b602"
+            "url": "https://github.com/schemacrawler/SchemaCrawler-Installers/releases/download/v18.1.0/SchemaCrawler-18.1.0.msi",
+            "hash": "d877505a272b0a64b0fe12b136294c766f8f3c82745765b46bcabbc29a91166b"
         }
     },
     "extract_dir": "SchemaCrawler",
